@@ -31,10 +31,10 @@ const TestimonialCard = ({
 	return (
 		<Card>
 			<div className='p-6'>
-				<Quote className='mb-4 size-10 text-primary/40' />
+				<Quote className='text-primary/40 mb-4 size-10' />
 				<div className='mb-4 flex gap-1'>
 					{[...Array(rate)].map((_, i) => (
-						<Star className='size-4 fill-current text-primary' key={i} />
+						<Star className='text-primary size-4 fill-current' key={i} />
 					))}
 				</div>
 				<p className='mb-6 line-clamp-3 leading-relaxed'>{comment}</p>

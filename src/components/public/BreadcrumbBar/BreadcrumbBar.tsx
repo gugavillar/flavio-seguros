@@ -11,12 +11,12 @@ export const BreadcrumbBar = ({ breadcrumbs }: BreadcrumbBarProps) => {
 	if (!breadcrumbs.length) return null
 
 	return (
-		<div className='border-gray-300 border-t bg-off-white-2'>
+		<div className='bg-off-white-2 border-t border-gray-300'>
 			<div className='container mx-auto px-4 py-3'>
 				<nav aria-label='Breadcrumb'>
-					<ol className='flex flex-wrap items-center gap-1.5 text-gray-500 text-sm sm:gap-2.5'>
+					<ol className='flex flex-wrap items-center gap-1.5 text-sm text-gray-500 sm:gap-2.5'>
 						<li className='inline-flex items-center gap-1.5'>
-							<NavLink className='text-gray-500 hover:text-primary' to='/'>
+							<NavLink className='hover:text-primary text-gray-500' to='/'>
 								Início
 							</NavLink>
 						</li>

@@ -14,15 +14,15 @@ export const DescriptionCard = ({
 	return (
 		<Card className='group'>
 			<div className='flex flex-col space-y-1.5 p-6'>
-				<div className='mb-4 flex size-14 items-center justify-center rounded-xl bg-primary-gradient text-white transition-transform duration-300 group-hover:scale-110'>
+				<div className='bg-primary-gradient mb-4 flex size-14 items-center justify-center rounded-xl text-white transition-transform duration-300 group-hover:scale-110'>
 					<Icon data-testid='description-card-icon' />
 				</div>
-				<h3 className='font-semibold font-title text-black/80 text-xl tracking-tight transition-colors group-hover:text-primary'>
+				<h3 className='font-title group-hover:text-primary text-xl font-semibold tracking-tight text-black/80 transition-colors'>
 					{title}
 				</h3>
 			</div>
 			<div className='p-6 pt-0'>
-				<p className='text-gray-500 text-sm leading-relaxed'>{description}</p>
+				<p className='text-sm leading-relaxed text-gray-500'>{description}</p>
 			</div>
 		</Card>
 	)

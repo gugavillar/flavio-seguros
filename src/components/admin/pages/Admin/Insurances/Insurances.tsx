@@ -43,10 +43,10 @@ export const Insurances = () => {
 						key={primary['company-name']}
 						title={primary['company-name']}
 					>
-						<div className='mt-1 space-y-1 border-slate-300 border-t pt-2'>
+						<div className='mt-1 space-y-1 border-t border-slate-300 pt-2'>
 							{items.map(({ 'company-site': url }, index) => (
 								<a
-									className='-mx-3 flex items-center justify-between rounded-lg px-3 py-2 transition-colors duration-200 hover:bg-primary/10'
+									className='hover:bg-primary/10 -mx-3 flex items-center justify-between rounded-lg px-3 py-2 transition-colors duration-200'
 									href={url}
 									key={url}
 									rel='noopener noreferrer'

@@ -12,14 +12,14 @@ export const AccordionContentText = ({ faqs }: AccordionContentTextProps) => {
 		<Accordion className='space-y-4' collapsible type='single'>
 			{faqs.map((faq, index) => (
 				<AccordionItem
-					className='rounded-xl border border-gray-300 bg-white px-6 transition-shadow data-[state=open]:shadow-card'
+					className='data-[state=open]:shadow-card rounded-xl border border-gray-300 bg-white px-6 transition-shadow'
 					key={faq['faq-question']}
 					value={`item-${index}`}
 				>
-					<AccordionTrigger className='cursor-pointer py-6 text-left font-semibold text-black/80 hover:text-primary hover:no-underline data-[state=open]:text-primary'>
+					<AccordionTrigger className='hover:text-primary data-[state=open]:text-primary cursor-pointer py-6 text-left font-semibold text-black/80 hover:no-underline'>
 						{faq['faq-question']}
 					</AccordionTrigger>
-					<AccordionContent className='pb-6 text-left text-gray-500 leading-relaxed'>
+					<AccordionContent className='pb-6 text-left leading-relaxed text-gray-500'>
 						{faq['faq-answer']}
 					</AccordionContent>
 				</AccordionItem>

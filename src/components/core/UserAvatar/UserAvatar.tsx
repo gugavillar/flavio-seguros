@@ -19,13 +19,13 @@ export const UserAvatar = ({ name, description, image }: UserAvatarProps) => {
 			{image ? (
 				<img alt='User avatar' className='inline-flex size-11 items-center justify-center rounded-full' src={image} />
 			) : (
-				<div className='inline-flex size-11 items-center justify-center rounded-full bg-primary-gradient font-semibold text-white'>
+				<div className='bg-primary-gradient inline-flex size-11 items-center justify-center rounded-full font-semibold text-white'>
 					{firstLetter}
 				</div>
 			)}
 			<div className='flex flex-col'>
-				<span className='font-semibold text-black/80 text-sm'>{name}</span>
-				<span className='hidden text-gray-500 text-xs sm:block'>{description}</span>
+				<span className='text-sm font-semibold text-black/80'>{name}</span>
+				<span className='hidden text-xs text-gray-500 sm:block'>{description}</span>
 			</div>
 		</div>
 	)

@@ -25,10 +25,10 @@ const ExplanationSectionCard = ({
 	return (
 		<div className='rounded-lg bg-white text-gray-500 shadow-sm transition-all hover:shadow-2xl'>
 			<div className='p-6 text-center'>
-				<div className='mx-auto mb-4 flex size-14 items-center justify-center rounded-xl bg-primary-gradient text-white'>
+				<div className='bg-primary-gradient mx-auto mb-4 flex size-14 items-center justify-center rounded-xl text-white'>
 					<Icon className='size-7' />
 				</div>
-				<h3 className='mb-2 font-semibold font-title text-black/80 text-lg'>{title}</h3>
+				<h3 className='font-title mb-2 text-lg font-semibold text-black/80'>{title}</h3>
 				<p className='text-sm'>{description}</p>
 			</div>
 		</div>

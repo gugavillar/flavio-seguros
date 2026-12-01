@@ -15,7 +15,7 @@ export const Doubts = () => {
 		>
 			<Button
 				as='a'
-				className='border border-gray-200 bg-white text-primary hover:bg-white/70'
+				className='text-primary border border-gray-200 bg-white hover:bg-white/70'
 				href={generateWhatsAppLink({ message: messages.careers })}
 				target='_blank'
 			>

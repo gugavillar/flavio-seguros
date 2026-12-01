@@ -8,7 +8,7 @@ const SocialLink = ({ href, icon }: { href: string; icon: ReactNode }) => {
 	return (
 		<a
 			aria-label='Social link'
-			className='flex h-10 w-10 items-center justify-center rounded-full bg-gray-200/10 transition-colors hover:bg-primary'
+			className='hover:bg-primary flex h-10 w-10 items-center justify-center rounded-full bg-gray-200/10 transition-colors'
 			href={href}
 			rel='noopener noreferrer'
 			target='_blank'
@@ -39,7 +39,7 @@ export const Footer = () => {
 				<div className='mb-12 grid gap-12 md:grid-cols-4'>
 					<div className='space-y-4'>
 						<AvatarLogo src='https://images.prismic.io/flavio-seguros-ssr/aZYpKcFoBIGEgiV5_Logo-white.webp?auto=format,compress' />
-						<p className='text-gray-400 text-sm leading-relaxed'>
+						<p className='text-sm leading-relaxed text-gray-400'>
 							Há mais de 20 anos protegendo famílias brasileiras com as melhores soluções em seguros.
 						</p>
 						<div className='flex gap-4'>
@@ -52,7 +52,7 @@ export const Footer = () => {
 					<LinkList {...company} />
 					<LinkList {...support} />
 				</div>
-				<div className='flex flex-col items-center justify-between gap-4 border-gray-200/30 border-t pt-8 md:flex-row'>
+				<div className='flex flex-col items-center justify-between gap-4 border-t border-gray-200/30 pt-8 md:flex-row'>
 					<SusepNumber />
 				</div>
 			</div>

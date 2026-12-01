@@ -14,8 +14,8 @@ export const HeaderSection = ({ badgeLabel, title, description, icon, className,
 	return (
 		<div className={twMerge('mb-12', className)} {...props}>
 			{badgeLabel && <Badge icon={icon} label={badgeLabel} />}
-			<h2 className='mb-4 font-bold font-title text-3xl text-black/80 md:text-4xl'>{title}</h2>
-			<p className='text-gray-500 text-lg'>{description}</p>
+			<h2 className='font-title mb-4 text-3xl font-bold text-black/80 md:text-4xl'>{title}</h2>
+			<p className='text-lg text-gray-500'>{description}</p>
 		</div>
 	)
 }

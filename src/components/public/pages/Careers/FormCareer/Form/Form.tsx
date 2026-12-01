@@ -96,46 +96,46 @@ export const Form = () => {
 	}
 
 	return (
-		<div className='mx-auto max-w-2xl rounded-lg border border-gray-200 bg-white shadow-sm shadow-soft-white'>
+		<div className='shadow-soft-white mx-auto max-w-2xl rounded-lg border border-gray-200 bg-white shadow-sm'>
 			<div className='p-8'>
 				<form className='space-y-6' onSubmit={handleSubmit(onSubmit)}>
 					<div className='space-y-2'>
 						<Label htmlFor='name'>Nome completo*</Label>
 						<Input id='name' placeholder='Seu nome completo' {...register('name')} />
-						{errors.name && <p className='text-red-500 text-xs'>{errors.name.message}</p>}
+						{errors.name && <p className='text-xs text-red-500'>{errors.name.message}</p>}
 					</div>
 					<div className='grid gap-4 md:grid-cols-2'>
 						<div className='space-y-2'>
 							<Label htmlFor='email'>E-mail*</Label>
 							<Input id='email' placeholder='seu@email.com' type='email' {...register('email')} />
-							{errors.email && <p className='text-red-500 text-xs'>{errors.email.message}</p>}
+							{errors.email && <p className='text-xs text-red-500'>{errors.email.message}</p>}
 						</div>
 						<div className='space-y-2'>
 							<Label htmlFor='phone'>Telefone*</Label>
 							<MaskedInput format='(##) #####-####' id='phone' placeholder='(99) 99999-9999' {...register('phone')} />
-							{errors.phone && <p className='text-red-500 text-xs'>{errors.phone.message}</p>}
+							{errors.phone && <p className='text-xs text-red-500'>{errors.phone.message}</p>}
 						</div>
 					</div>
 					<div className='space-y-2'>
 						<Label htmlFor='message'>Mensagem (opcional)</Label>
 						<textarea
-							className='flex min-h-20 w-full resize-none rounded-md border border-gray-400 px-3 py-2 text-base ring-offset-white file:border-0 file:bg-transparent file:font-medium file:text-black/80 file:text-sm placeholder:text-gray-400 focus-visible:outline-none disabled:cursor-not-allowed disabled:opacity-50 md:text-sm'
+							className='flex min-h-20 w-full resize-none rounded-md border border-gray-400 px-3 py-2 text-base ring-offset-white file:border-0 file:bg-transparent file:text-sm file:font-medium file:text-black/80 placeholder:text-gray-400 focus-visible:outline-none disabled:cursor-not-allowed disabled:opacity-50 md:text-sm'
 							id='message'
 							maxLength={1000}
 							placeholder='Conte um pouco sobre você, sua experiência e área de interesse...'
 							rows={4}
 							{...register('message')}
 						/>
-						{errors.message && <p className='text-red-500 text-xs'>{errors.message.message}</p>}
+						{errors.message && <p className='text-xs text-red-500'>{errors.message.message}</p>}
 					</div>
 					<div className='space-y-2'>
 						<Label htmlFor='file'>Currículo em PDF*</Label>
 						{file ? (
-							<div className='flex items-center gap-3 rounded-lg border border-gray-200 bg-primary/10 p-4'>
-								<FileText className='size-8 shrink-0 text-primary' />
+							<div className='bg-primary/10 flex items-center gap-3 rounded-lg border border-gray-200 p-4'>
+								<FileText className='text-primary size-8 shrink-0' />
 								<div className='min-w-0 flex-1'>
-									<p className='truncate text-black/80 text-sm'>{file?.name}</p>
-									<p className='text-gray-500 text-xs'>{(file?.size / 1024).toFixed(0)} KB</p>
+									<p className='truncate text-sm text-black/80'>{file?.name}</p>
+									<p className='text-xs text-gray-500'>{(file?.size / 1024).toFixed(0)} KB</p>
 								</div>
 								<button
 									className='cursor-pointer text-gray-500 transition-colors hover:text-red-500'
@@ -164,19 +164,19 @@ export const Form = () => {
 											type='file'
 										/>
 										<button
-											className='w-full cursor-pointer cursor-pointer" rounded-lg border-2 border-gray-200 border-dashed p-8 text-center transition-colors hover:border-primary/50 hover:bg-primary/10'
+											className='cursor-pointer" hover:border-primary/50 hover:bg-primary/10 w-full cursor-pointer rounded-lg border-2 border-dashed border-gray-200 p-8 text-center transition-colors'
 											onClick={() => inputRef.current?.click()}
 											type='button'
 										>
 											<Upload className='mx-auto mb-3 size-10 text-gray-500' />
-											<p className='text-black/80 text-sm'>Clique para selecionar seu currículo</p>
-											<p className='mt-1 text-gray-500 text-xs'>Apenas PDF, máximo de 2MB</p>
+											<p className='text-sm text-black/80'>Clique para selecionar seu currículo</p>
+											<p className='mt-1 text-xs text-gray-500'>Apenas PDF, máximo de 2MB</p>
 										</button>
 									</>
 								)}
 							/>
 						)}
-						{errors.file && <p className='text-red-500 text-xs'>{errors?.file?.message as string}</p>}
+						{errors.file && <p className='text-xs text-red-500'>{errors?.file?.message as string}</p>}
 					</div>
 					<Button className='w-full' disabled={isSubmitting} type='submit'>
 						{isSubmitting ? (

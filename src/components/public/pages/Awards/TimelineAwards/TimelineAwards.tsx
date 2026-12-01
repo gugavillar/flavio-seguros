@@ -24,12 +24,12 @@ const CardAward = ({
 	'timeline-award-description-award': string
 }) => {
 	return (
-		<div className='rounded-lg border border-gray-200 bg-white text-gray-500 shadow-sm transition-all duration-300 hover:shadow-soft-white'>
+		<div className='hover:shadow-soft-white rounded-lg border border-gray-200 bg-white text-gray-500 shadow-sm transition-all duration-300'>
 			<div className='p-5'>
 				<div className='flex items-start gap-3'>
-					<Medal className='mt-0.5 size-5 shrink-0 text-primary' />
+					<Medal className='text-primary mt-0.5 size-5 shrink-0' />
 					<div>
-						<h4 className='font-semibold text-black/80 text-sm'>{title}</h4>
+						<h4 className='text-sm font-semibold text-black/80'>{title}</h4>
 						<p className='mt-1 text-xs'>{description}</p>
 					</div>
 				</div>
@@ -50,10 +50,10 @@ const Timeline = ({
 	return (
 		<div className='mb-8 flex gap-6 last:mb-0'>
 			<div className='flex h-auto flex-col items-center'>
-				<div className='flex size-16 items-center justify-center rounded-full bg-primary-gradient font-bold text-lg text-white shadow-soft-white'>
+				<div className='bg-primary-gradient shadow-soft-white flex size-16 items-center justify-center rounded-full text-lg font-bold text-white'>
 					{year}
 				</div>
-				{!isLast && <div className='mt-4 w-0.5 grow bg-primary/60' data-testid='timeline-line' />}
+				{!isLast && <div className='bg-primary/60 mt-4 w-0.5 grow' data-testid='timeline-line' />}
 			</div>
 			<div className='flex-1 pt-2'>
 				<div className='grid gap-4 md:grid-cols-2'>

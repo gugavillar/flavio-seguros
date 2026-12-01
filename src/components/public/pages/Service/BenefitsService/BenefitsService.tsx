@@ -8,7 +8,7 @@ export const BenefitsService = ({ 'insurance-benefits': benefits }: BenefitsServ
 	return (
 		<PageContainer className='py-20'>
 			<div className='container mx-auto'>
-				<h2 className='mb-12 text-center font-bold font-title text-3xl text-black/80 md:text-4xl'>
+				<h2 className='font-title mb-12 text-center text-3xl font-bold text-black/80 md:text-4xl'>
 					Principais benefícios
 				</h2>
 				<div className='grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3'>

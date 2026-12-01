@@ -11,7 +11,7 @@ export const principalServices = [
 	},
 	{
 		description: 'Plataforma de atendimento via WhatsApp.',
-		image: <WhatsAppIcon className='size-12 fill-primary' />,
+		image: <WhatsAppIcon className='fill-primary size-12' />,
 		name: 'WhatsApp',
 		url: 'https://painel.multi360.com.br/login.html',
 	},

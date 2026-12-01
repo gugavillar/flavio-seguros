@@ -18,10 +18,10 @@ export const HeroService = ({ title, subtitle, icon: Icon, badgeLabel }: HeroSer
 				<div className='flex flex-col items-center gap-12 lg:flex-row'>
 					<div className='flex-1 text-center lg:text-left'>
 						<Badge className='bg-slate-100/15 text-white' label={badgeLabel} />
-						<h1 className='mb-6 font-bold font-title text-4xl text-white leading-tight md:text-5xl lg:text-6xl'>
+						<h1 className='font-title mb-6 text-4xl leading-tight font-bold text-white md:text-5xl lg:text-6xl'>
 							{title}
 						</h1>
-						<p className='mb-8 max-w-3xl text-gray-300 text-lg opacity-90 md:text-xl'>{subtitle}</p>
+						<p className='mb-8 max-w-3xl text-lg text-gray-300 opacity-90 md:text-xl'>{subtitle}</p>
 						<a
 							className='inline-flex items-center gap-2 rounded-xl border border-white/80 py-1.5 pr-2 pl-4 text-white transition-all duration-300 hover:scale-105'
 							href={generateWhatsAppLink({ message: messages.price(title) })}

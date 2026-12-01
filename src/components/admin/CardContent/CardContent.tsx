@@ -22,24 +22,24 @@ export const CardContent = <T extends ElementType = 'div'>({
 		<Component
 			className={twMerge(
 				'group block rounded-lg border border-slate-300 shadow-lg transition-all duration-300 ease-out backdrop:blur-sm',
-				isLink && 'hover:scale-105 hover:border-primary'
+				isLink && 'hover:border-primary hover:scale-105'
 			)}
 			{...props}
 		>
 			<div className='relative h-full overflow-hidden font-sans'>
 				<div className='relative p-6'>
 					<div className='flex items-start gap-4'>
-						<div className='rounded-xl bg-primary/5 p-3 text-primary'>{icon}</div>
+						<div className='bg-primary/5 text-primary rounded-xl p-3'>{icon}</div>
 						<div className='min-w-0 flex-1'>
 							<h3
 								className={twMerge(
-									'truncate font-semibold font-title text-black/80',
-									isLink && 'transition-colors duration-300 group-hover:text-primary'
+									'font-title truncate font-semibold text-black/80',
+									isLink && 'group-hover:text-primary transition-colors duration-300'
 								)}
 							>
 								{title}
 							</h3>
-							{description && <p className='mt-1 line-clamp-2 text-gray-500 text-sm'>{description}</p>}
+							{description && <p className='mt-1 line-clamp-2 text-sm text-gray-500'>{description}</p>}
 							{children}
 						</div>
 					</div>

@@ -32,7 +32,7 @@ const EmergencePhoneCard = ({
 						width={160}
 					/>
 				</div>
-				<h3 className='mb-6 text-center font-semibold text-black/80 text-lg'>{title}</h3>
+				<h3 className='mb-6 text-center text-lg font-semibold text-black/80'>{title}</h3>
 				<div className='flex flex-col items-center justify-center gap-4'>
 					<Button as='a' href={`tel:${assistancePhone}`}>
 						<Phone />

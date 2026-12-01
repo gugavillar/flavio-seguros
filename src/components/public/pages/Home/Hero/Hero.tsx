@@ -53,10 +53,10 @@ export const Hero = ({
 	return (
 		<PageContainer className='bg-primary-gradient'>
 			<div className='mx-auto max-w-4xl text-center'>
-				<h2 className='mb-6 font-bold font-title text-2xl text-white md:text-3xl lg:text-4xl'>
+				<h2 className='font-title mb-6 text-2xl font-bold text-white md:text-3xl lg:text-4xl'>
 					{primary['cta-title']}
 				</h2>
-				<p className='mx-auto mb-8 max-w-2xl text-gray-300 text-lg'>{primary['cta-description']}</p>
+				<p className='mx-auto mb-8 max-w-2xl text-lg text-gray-300'>{primary['cta-description']}</p>
 				<div className='mx-auto mb-12 flex max-w-xl flex-col gap-4 sm:flex-row'>
 					<div className='relative w-full'>
 						<label className='hidden' htmlFor='services'>
@@ -77,7 +77,7 @@ export const Hero = ({
 					<Button
 						as='a'
 						className={twMerge(
-							'bg-white text-primary hover:bg-white hover:opacity-70',
+							'text-primary bg-white hover:bg-white hover:opacity-70',
 							!service && 'pointer-events-none cursor-not-allowed opacity-50'
 						)}
 						href={generateWhatsAppLink({ message: messages.price(service) })}

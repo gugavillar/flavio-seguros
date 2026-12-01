@@ -98,6 +98,7 @@ export interface FileRoutesByFullPath {
   '/login': typeof LoginRoute
   '/robots.txt': typeof RobotsDottxtRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/': typeof publicLayoutIndexRoute
   '/api/file': typeof ApiFileRoute
   '/admin': typeof adminLayoutAdminRoute
   '/$service': typeof publicLayoutServiceRoute
@@ -106,12 +107,12 @@ export interface FileRoutesByFullPath {
   '/premiacoes': typeof publicLayoutPremiacoesRoute
   '/trabalhe-conosco': typeof publicLayoutTrabalheConoscoRoute
   '/api/auth/$': typeof ApiAuthSplatRoute
-  '/': typeof publicLayoutIndexRoute
 }
 export interface FileRoutesByTo {
   '/login': typeof LoginRoute
   '/robots.txt': typeof RobotsDottxtRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/': typeof publicLayoutIndexRoute
   '/api/file': typeof ApiFileRoute
   '/admin': typeof adminLayoutAdminRoute
   '/$service': typeof publicLayoutServiceRoute
@@ -120,7 +121,6 @@ export interface FileRoutesByTo {
   '/premiacoes': typeof publicLayoutPremiacoesRoute
   '/trabalhe-conosco': typeof publicLayoutTrabalheConoscoRoute
   '/api/auth/$': typeof ApiAuthSplatRoute
-  '/': typeof publicLayoutIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -145,6 +145,7 @@ export interface FileRouteTypes {
     | '/login'
     | '/robots.txt'
     | '/sitemap.xml'
+    | '/'
     | '/api/file'
     | '/admin'
     | '/$service'
@@ -153,12 +154,12 @@ export interface FileRouteTypes {
     | '/premiacoes'
     | '/trabalhe-conosco'
     | '/api/auth/$'
-    | '/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/login'
     | '/robots.txt'
     | '/sitemap.xml'
+    | '/'
     | '/api/file'
     | '/admin'
     | '/$service'
@@ -167,7 +168,6 @@ export interface FileRouteTypes {
     | '/premiacoes'
     | '/trabalhe-conosco'
     | '/api/auth/$'
-    | '/'
   id:
     | '__root__'
     | '/login'
@@ -222,14 +222,14 @@ declare module '@tanstack/react-router' {
     '/(admin)/_layout': {
       id: '/(admin)/_layout'
       path: ''
-      fullPath: ''
+      fullPath: '/'
       preLoaderRoute: typeof adminLayoutRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/(public)/_layout': {
       id: '/(public)/_layout'
       path: ''
-      fullPath: ''
+      fullPath: '/'
       preLoaderRoute: typeof publicLayoutRouteImport
       parentRoute: typeof rootRouteImport
     }

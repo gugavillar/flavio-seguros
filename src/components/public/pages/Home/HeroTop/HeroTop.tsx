@@ -37,10 +37,10 @@ export const HeroTop = ({
 		<PageContainer className='relative overflow-hidden pt-24 pb-16 lg:pt-32 lg:pb-24'>
 			<div className='grid items-center gap-12 lg:grid-cols-2 lg:gap-16'>
 				<div className='animate-fade-up space-y-8'>
-					<h1 className='font-bold font-title text-4xl text-black/80 leading-tight md:text-5xl lg:text-[3.65rem]'>
+					<h1 className='font-title text-4xl leading-tight font-bold text-black/80 md:text-5xl lg:text-[3.65rem]'>
 						{firstPart} <span className='text-primary'>{secondPart}</span>
 					</h1>
-					<p className='text-gray-500 text-lg leading-relaxed lg:max-w-xl'>{primary['hero-description']}</p>
+					<p className='text-lg leading-relaxed text-gray-500 lg:max-w-xl'>{primary['hero-description']}</p>
 
 					<ul className='space-y-3'>
 						{items.map((item, index) => (
@@ -55,7 +55,7 @@ export const HeroTop = ({
 							Solicitar cotação grátis
 						</Button>
 						<a
-							className='inline-flex cursor-pointer items-center justify-center rounded-md border border-primary bg-transparent px-4 py-1.5 text-primary shadow-2xs transition-all duration-500 hover:bg-primary/10'
+							className='border-primary text-primary hover:bg-primary/10 inline-flex cursor-pointer items-center justify-center rounded-md border bg-transparent px-4 py-1.5 shadow-2xs transition-all duration-500'
 							href={`#${NAVIGATION_HASH.SERVICES}`}
 							onClick={() => goToHash(NAVIGATION_HASH.SERVICES)}
 						>
@@ -65,16 +65,16 @@ export const HeroTop = ({
 					<div className='flex items-center gap-8 pt-4 max-sm:justify-center'>
 						{stats.map((item, index) => (
 							<Fragment key={index}>
-								<div className='text-center md:min-w-32 md:max-w-32'>
-									<p className='font-bold text-2xl text-black/80'>{item.title}</p>
-									<p className='text-gray-500 text-sm'>{item.subtitle}</p>
+								<div className='text-center md:max-w-32 md:min-w-32'>
+									<p className='text-2xl font-bold text-black/80'>{item.title}</p>
+									<p className='text-sm text-gray-500'>{item.subtitle}</p>
 								</div>
 								<div className='h-12 w-px bg-gray-200 last:hidden' />
 							</Fragment>
 						))}
 					</div>
 				</div>
-				<div className='relative min-w-0 animate-fade-up'>
+				<div className='animate-fade-up relative min-w-0'>
 					<Swiper
 						autoplay={{
 							delay: 4000,
@@ -101,7 +101,7 @@ export const HeroTop = ({
 						))}
 					</Swiper>
 					<FloatCard
-						className='-bottom-6 -left-6 z-10 animate-float'
+						className='animate-float -bottom-6 -left-6 z-10'
 						description='Proteção garantida'
 						icon={<Shield className='text-white' />}
 						title='100% Seguro'

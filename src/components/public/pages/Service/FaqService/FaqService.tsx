@@ -11,7 +11,7 @@ export const FaqService = ({ faqs }: FaqServiceProps) => {
 	return (
 		<PageContainer className='py-20'>
 			<div className='container mx-auto max-w-3xl'>
-				<h2 className='mb-12 text-center font-bold font-title text-3xl md:text-4xl'>Perguntas frequentes</h2>
+				<h2 className='font-title mb-12 text-center text-3xl font-bold md:text-4xl'>Perguntas frequentes</h2>
 				<div className='space-y-4'>
 					<AccordionContentText faqs={faqs} />
 				</div>

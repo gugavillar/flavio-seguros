@@ -24,13 +24,13 @@ type ValueCardProps = {
 
 const ValueCard = ({ icon: Icon, title, description }: ValueCardProps) => {
 	return (
-		<div className='rounded-lg border border-gray-200 bg-white text-center text-gray-500 shadow-sm transition-all duration-300 hover:shadow-soft-white'>
+		<div className='hover:shadow-soft-white rounded-lg border border-gray-200 bg-white text-center text-gray-500 shadow-sm transition-all duration-300'>
 			<div className='p-6 pt-8'>
-				<div className='mx-auto mb-4 flex size-14 items-center justify-center rounded-2xl bg-primary/10'>
-					<Icon className='size-7 text-primary' />
+				<div className='bg-primary/10 mx-auto mb-4 flex size-14 items-center justify-center rounded-2xl'>
+					<Icon className='text-primary size-7' />
 				</div>
-				<h3 className='mb-2 font-semibold text-black/80 text-lg'>{title}</h3>
-				<p className='text-gray-500 text-sm leading-relaxed'>{description}</p>
+				<h3 className='mb-2 text-lg font-semibold text-black/80'>{title}</h3>
+				<p className='text-sm leading-relaxed text-gray-500'>{description}</p>
 			</div>
 		</div>
 	)
@@ -40,7 +40,7 @@ export const SmallTeam = ({ data: { primary, items } }: { data: TeamsWhyDifferen
 	return (
 		<PageContainer>
 			<div className='mb-16 text-center'>
-				<h2 className='mb-4 font-bold font-title text-3xl text-black/80 md:text-4xl'>
+				<h2 className='font-title mb-4 text-3xl font-bold text-black/80 md:text-4xl'>
 					{primary['teams-why-difference-title']}
 				</h2>
 				<p className='mx-auto max-w-2xl text-gray-500'>{primary['teams-why-difference-description']}</p>

@@ -1,7 +1,7 @@
 export const Footer = () => {
 	return (
-		<footer className='mt-20 border-primary/40 border-t pt-10'>
-			<div className='flex flex-col items-center justify-between gap-6 text-black text-sm sm:flex-row'>
+		<footer className='border-primary/40 mt-20 border-t pt-10'>
+			<div className='flex flex-col items-center justify-between gap-6 text-sm text-black sm:flex-row'>
 				<div className='flex flex-col gap-2'>
 					<img
 						alt='Logo'

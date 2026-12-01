@@ -8,7 +8,7 @@ type TrustedPartnersProps = Pick<AwardsPrismicType, 'partners-award-title' | 'pa
 
 const PartnerCard = ({ name, image }: { name: string; image: object }) => {
 	return (
-		<div className='rounded-lg border border-gray-200 bg-white text-gray-500 shadow-sm transition-all duration-300 hover:border-primary hover:shadow-soft-white'>
+		<div className='hover:border-primary hover:shadow-soft-white rounded-lg border border-gray-200 bg-white text-gray-500 shadow-sm transition-all duration-300'>
 			<div className='flex aspect-square flex-col items-center justify-center p-6'>
 				<div className='mb-3 flex size-16 items-center justify-center rounded-xl'>
 					<PrismicImage
@@ -19,7 +19,7 @@ const PartnerCard = ({ name, image }: { name: string; image: object }) => {
 						width={64}
 					/>
 				</div>
-				<p className='text-center text-gray-500 text-xs'>{name}</p>
+				<p className='text-center text-xs text-gray-500'>{name}</p>
 			</div>
 		</div>
 	)

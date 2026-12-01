@@ -74,14 +74,14 @@ export const Navbar = ({ showLinks = true }: NavbarProps) => {
 	const closeMenu = () => setIsOpen(false)
 
 	return (
-		<header className='fixed top-0 right-0 left-0 z-50 border-gray-200 border-b bg-off-white-1'>
+		<header className='bg-off-white-1 fixed top-0 right-0 left-0 z-50 border-b border-gray-200'>
 			<div className='container mx-auto p-4' ref={ref}>
 				<nav aria-label='Navbar' className='flex items-center justify-between'>
 					<AvatarLogo src='https://images.prismic.io/flavio-seguros-ssr/aZLk51WLo0XkEiE0_Logo.webp?auto=format,compress' />
 					{showLinks && <Links isOpen={isOpen} setIsOpen={setIsOpen} />}
 				</nav>
 				{isOpen && showLinks && (
-					<div className='absolute top-full right-0 left-0 animate-fade-up border-border border-b bg-off-white-1 lg:hidden'>
+					<div className='animate-fade-up border-border bg-off-white-1 absolute top-full right-0 left-0 border-b lg:hidden'>
 						<div className='flex flex-col gap-4 p-4 text-gray-500'>
 							<NavLink {...commonProps} hash={NAVIGATION_HASH.SERVICES} onClick={closeMenu} to='/'>
 								Seguros

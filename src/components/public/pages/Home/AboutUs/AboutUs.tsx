@@ -22,12 +22,12 @@ export type AboutUsPrismicType = {
 
 const AboutUsCard = ({ icon: Icon, title, description }: { icon: LucideIcon; title: string; description: string }) => {
 	return (
-		<div className='group rounded-xl bg-gray-200/50 p-4 text-left transition-colors hover:bg-primary/15'>
-			<div className='mb-4 flex size-12 items-center justify-center rounded-lg bg-primary-gradient text-white transition-transform group-hover:scale-110'>
+		<div className='group hover:bg-primary/15 rounded-xl bg-gray-200/50 p-4 text-left transition-colors'>
+			<div className='bg-primary-gradient mb-4 flex size-12 items-center justify-center rounded-lg text-white transition-transform group-hover:scale-110'>
 				<Icon />
 			</div>
 			<h3 className='mb-2 font-semibold text-black/80'>{title}</h3>
-			<p className='text-gray-500 text-sm'>{description}</p>
+			<p className='text-sm text-gray-500'>{description}</p>
 		</div>
 	)
 }
@@ -45,7 +45,7 @@ export const AboutUs = ({
 				<div className='relative order-2 lg:order-1'>
 					<div className='relative'>
 						<PrismicImage
-							className='mx-auto w-full max-w-lg animate-float rounded-xl'
+							className='animate-float mx-auto w-full max-w-lg rounded-xl'
 							field={primary['about-us-image']}
 							imgixParams={{ auto: ['format', 'compress'], fit: 'max', q: 75, w: 720 }}
 							loading='eager'

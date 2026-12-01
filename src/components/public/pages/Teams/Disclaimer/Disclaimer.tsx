@@ -3,7 +3,7 @@ import { disclaimer } from '@/__mocks__/teams'
 const Informer = ({ title, description }: { title: string; description: string }) => {
 	return (
 		<div>
-			<p className='mb-2 font-bold font-title text-4xl md:text-5xl'>{title}</p>
+			<p className='font-title mb-2 text-4xl font-bold md:text-5xl'>{title}</p>
 			<p className='text-sm'>{description}</p>
 		</div>
 	)
