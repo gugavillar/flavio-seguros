@@ -22,7 +22,13 @@ const config = defineConfig({
 		nitro(),
 		// this is the plugin that enables path aliases
 		tailwindcss(),
-		tanstackStart(),
+		tanstackStart({
+			server: {
+				build: {
+					inlineCss: true,
+				},
+			},
+		}),
 		viteReact(),
 	],
 })
