@@ -12,8 +12,8 @@ export const Route = createFileRoute('/api/file')({
 
 				const file = requestUrl.searchParams.get('file')
 
-				if (!file) {
-					return new Response('Arquivo não informado', {
+				if (!file?.startsWith('curriculo/')) {
+					return new Response('Arquivo inválido', {
 						status: 400,
 					})
 				}

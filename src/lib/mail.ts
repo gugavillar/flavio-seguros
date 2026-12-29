@@ -15,11 +15,13 @@ type Data = {
 
 const dataSchema = z.object({
 	email: z.email().refine((email) => validateEmail(email)),
-	file: z.string(),
+	file: z.string().startsWith('curriculo/'),
 	message: z.string().optional(),
 	name: z.string(),
 	phone: z.string().refine((phone) => validatePhone(phone)),
 })
+
+const escapeHtml = (value: string) => value.replace(/[&<>"']/g, (char) => `&#${char.charCodeAt(0)};`)
 
 const resend = new Resend(process.env.RESEND_API_KEY)
 
@@ -49,22 +51,23 @@ export const sendMail = createServerFn({ method: 'POST' })
 				html: `
 			     <div className='flex flex-col text-lg'>
 			     <p>
-			       Nome: <strong>${data.name}</strong>
+			       Nome: <strong>${escapeHtml(data.name)}</strong>
 			     </p>
 			     <p>
-			       Email: <strong>${data.email}</strong>
+			       Email: <strong>${escapeHtml(data.email)}</strong>
 			     </p>
 			     <p>
-			       Telefone: <strong>${data.phone}</strong>
+			       Telefone: <strong>${escapeHtml(data.phone)}</strong>
 			     </p>
 			     <p>
 			       Currículo: <strong>${url}</strong>
 			     </p>
 			     ${
-							data?.message &&
-							`<p>
-			         Mensagem: <strong>${data.message}</strong>
+							data.message
+								? `<p>
+			         Mensagem: <strong>${escapeHtml(data.message)}</strong>
 			       </p>`
+								: ''
 						}
 			     </div>
 			     `,

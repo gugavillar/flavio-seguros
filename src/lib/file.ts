@@ -60,13 +60,18 @@ export const sendFile = createServerFn({
 				expiresIn: 60,
 			})
 
-			await fetch(url, {
+			const response = await fetch(url, {
 				body: file,
 				headers: {
 					'Content-Type': 'application/pdf',
 				},
 				method: 'PUT',
+				signal: AbortSignal.timeout(30_000),
 			})
+
+			if (!response.ok) {
+				throw new Error(`Upload falhou: ${response.status}`)
+			}
 
 			return key
 		} catch {
